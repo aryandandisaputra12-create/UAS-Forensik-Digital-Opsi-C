@@ -1,0 +1,65 @@
+CATATAN HASH DAN INTEGRITAS BARANG BUKTI
+UAS FORENSIK DIGITAL – OPSI C
+
+Tanggal pemeriksaan: 15 Desember 2026
+Metode: Perhitungan hash kriptografis SHA-256 dan MD5
+Tujuan: Mencatat nilai hash sebagai sidik jari digital untuk membantu memeriksa
+apakah file berubah setelah nilai hash dicatat.
+
+1. BARANG BUKTI EMAIL
+
+Nama file:
+Bukti_Email_Phishing_Simulasi.eml
+
+Lokasi dalam paket:
+barang bukti/Bukti_Email_Phishing_Simulasi.eml
+
+Ukuran file:
+663 byte
+
+SHA-256:
+64DD71A9554C80DD5FE0B8BD427F52282BBB785947C1A2443634884440DA8B3D
+
+MD5:
+E196A5AE076FAD76CB620CA0FA0876C1
+
+
+2. BARANG BUKTI GAMBAR STEGANOGRAFI
+
+Nama file:
+Gambar_Steganografi.png
+
+Lokasi dalam paket:
+hasil analis/Gambar_Steganografi.png
+
+Ukuran file:
+2.122.563 byte
+
+SHA-256:
+5A90CCABBBB31C5EBD5EB06ECE803857744D4387E83A46DFBB6DA711DBA3470C
+
+MD5:
+B5592E291F9FD8EE4011862B56FC8A95
+
+
+3. HASIL VERIFIKASI
+
+Nilai SHA-256 dan MD5 dihitung ulang terhadap kedua file yang terdapat
+di dalam arsip ZIP yang diserahkan untuk pemeriksaan. Hasil perhitungan
+ulang cocok dengan nilai hash yang telah dicatat sebelumnya.
+
+Dengan demikian, nilai hash pada catatan ini sesuai dengan isi file
+yang diperiksa di dalam arsip tersebut.
+
+4. CATATAN
+
+a. Hash merupakan sidik jari digital file. Perubahan sekecil apa pun pada
+   isi file umumnya akan menghasilkan nilai hash yang berbeda.
+b. MD5 dicatat sebagai nilai pendukung/komparasi. Untuk pemeriksaan
+   integritas, SHA-256 lebih diutamakan.
+c. Kecocokan hash membuktikan kesamaan isi file pada saat dibandingkan,
+   bukan membuktikan keaslian sumber, waktu pembuatan, atau siapa pembuatnya.
+d. Catatan ini mencakup dua file di atas saja, bukan seluruh isi folder
+   atau seluruh file dalam arsip ZIP.
+
+Disusun untuk dokumentasi praktikum UAS Forensik Digital.
