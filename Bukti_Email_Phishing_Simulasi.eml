@@ -1,0 +1,25 @@
+
+From: "Admin Keamanan" <security@example.invalid>
+To: korban@example.test
+Date: Tue, 15 Dec 2026 09:15:00 +0700
+Subject: [PENTING] Verifikasi Akun Anda
+Message-ID: <simulasi001@example.invalid>
+Received: from mail.example.invalid (192.0.2.25)
+Authentication-Results: example.test;
+ spf=fail;
+ dkim=fail;
+ dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Yth. Pengguna,
+
+Kami mendeteksi aktivitas yang tidak biasa pada akun Anda.
+
+Silakan lakukan verifikasi melalui tautan berikut:
+https://login.example.invalid/verify
+
+Jika tidak melakukan verifikasi, akses akun Anda akan dibatasi.
+
+Terima kasih,
+Tim Keamanan Akun
